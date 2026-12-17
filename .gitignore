@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.lumen/
+*.log
+!runs/**/night-shift.log
+.DS_Store
